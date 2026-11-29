@@ -1,5 +1,4 @@
 
-// Outfit Collection
 
 const outfits = {
 
@@ -94,15 +93,10 @@ const outfits = {
 };
 
 
-// Generate Outfit Function
 
 function generateOutfit() {
 
-    // Get selected occasion
-
     let occasion = document.getElementById("occasion").value;
-
-    // Check selection
 
     if (occasion === "") {
 
@@ -111,19 +105,15 @@ function generateOutfit() {
         return;
     }
 
-    // Get outfit list
 
     let outfitList = outfits[occasion];
 
-    // Generate random index
 
     let randomIndex = Math.floor(Math.random() * outfitList.length);
 
-    // Select random outfit
 
     let selectedOutfit = outfitList[randomIndex];
 
-    // Display outfit details
 
     document.getElementById("topwear").innerText =
         selectedOutfit.top;
@@ -134,19 +124,15 @@ function generateOutfit() {
     document.getElementById("footwear").innerText =
         selectedOutfit.shoes;
 
-    // Display message
 
     document.getElementById("message").innerText =
         "Your outfit is ready! Have a great day.";
 
-    // Show result
 
     document.getElementById("result").style.display = "block";
 
 }
 
-
-// Reset Function
 
 function resetOutfit() {
 
