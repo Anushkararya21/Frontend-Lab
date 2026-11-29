@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Outfit Planner</title>
+
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Outfit Planner</h1>
+
+        <p class="subtitle">
+            Find your perfect outfit for every occasion!
+        </p>
+
+        <!-- Occasion Selection -->
+
+        <div class="selection">
+
+            <label>Select Occasion</label>
+
+            <select id="occasion">
+
+                <option value="">Choose an occasion</option>
+
+                <option value="college">College</option>
+
+                <option value="party">Party</option>
+
+                <option value="casual">Casual</option>
+
+                <option value="traditional">Traditional</option>
+
+            </select>
+
+        </div>
+
+        <!-- Generate Button -->
+
+        <div class="buttons">
+
+            <button onclick="generateOutfit()">
+                Generate Outfit
+            </button>
+
+            <button class="reset-btn" onclick="resetOutfit()">
+                Reset
+            </button>
+
+        </div>
+
+        <!-- Outfit Result -->
+
+        <div class="result" id="result">
+
+            <h2>Your Outfit Suggestion</h2>
+
+            <div class="outfit-card">
+
+                <div class="item">
+
+                    <h3>👕 Topwear</h3>
+
+                    <p id="topwear"></p>
+
+                </div>
+
+                <div class="item">
+
+                    <h3>👖 Bottomwear</h3>
+
+                    <p id="bottomwear"></p>
+
+                </div>
+
+                <div class="item">
+
+                    <h3>👟 Footwear</h3>
+
+                    <p id="footwear"></p>
+
+                </div>
+
+            </div>
+
+            <p class="message" id="message"></p>
+
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

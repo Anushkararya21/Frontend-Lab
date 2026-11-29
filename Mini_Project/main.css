@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5eef5;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #8e447e;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.selection label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+select:focus {
+    outline: none;
+    border-color: #a34d91;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 13px;
+    background: #a34d91;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #80366f;
+}
+
+.reset-btn {
+    background: #e63946;
+}
+
+.reset-btn:hover {
+    background: #bd2634;
+}
+
+/* Result Section */
+
+.result {
+    display: none;
+    margin-top: 30px;
+    background: #fcf5fb;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.result h2 {
+    text-align: center;
+    color: #8e447e;
+    margin-bottom: 20px;
+}
+
+.outfit-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #a34d91;
+}
+
+.item h3 {
+    color: #8e447e;
+    margin-bottom: 8px;
+}
+
+.item p {
+    color: #444;
+    font-size: 16px;
+}
+
+.message {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #8e447e;
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+}
